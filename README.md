@@ -1,5 +1,4 @@
 <div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&color=auto&height=120&text=Moon%20Wigeon&animation=fadeIn&fontColor=7a7fff&fontSize=50" />
     </div>
     <div align= "center"> 
     <div style="font-weight: 300; font-size: 15px; text-align: center; color: #333333;"></div> 
@@ -17,9 +16,5 @@
           </div>
     </div>
     <div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
-      <p>mwwwg@naver.com</p>
-    <div align= "center">  </div>  <br> 
-    <div align= "center">  </div> 
-    </div>
+</div>
     
